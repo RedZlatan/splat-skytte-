@@ -1,0 +1,3 @@
+Pistol: "GLOCK 21-S1" by sribnyjslavik, CGTrader (https://www.cgtrader.com/free-3d-models/military/melee/glock-21-s1),
+Royalty Free License (no AI). Converted for this game: split into frame, slide and magazine, textures reduced to 1024 px WebP.
+GLOCK is a trademark of GLOCK, Inc.; this project is not affiliated with it.
