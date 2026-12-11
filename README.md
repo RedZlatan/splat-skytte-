@@ -17,7 +17,9 @@ Erkännanden:
   - Muckross Abbey av danimalzan, https://superspl.at/scene/eafc9cbd
   - Gold King Mine Ghost Town - Lower Truck Loop av tosolini, https://superspl.at/scene/bb5062d1
   - De fyra sista strömmas från SuperSplats CDN. Kollisionen är byggd ur deras voxeldata med tools/import_supersplat.py.
-- Zombierna och spelarens kropp är figurer ur Microsoft Rocketbox (MIT, se soldier-LICENSE.txt).
+- Zombierna, spelarens kropp och de andra spelarna i deathmatch är figurer ur Microsoft Rocketbox (MIT, se soldier-LICENSE.txt).
 - Pistolen är "GLOCK 21-S1" av sribnyjslavik på CGTrader (royalty free, se pistol-LICENSE.txt). GLOCK är ett varumärke som tillhör GLOCK, Inc., och projektet har ingen koppling till företaget.
+- Geväret är "AKM" från OpenGameArt (CC0), med texturerna nedskalade.
+- Multiplayer går peer to peer med PeerJS (MIT) och PeerJS publika signalserver.
 - Ljud: pistolskott ur "The Free Firearm Sound Library" och zombieljud av artisticdude och ur "Zombie noises and moans", alla CC0 från OpenGameArt (se sfx/LICENSE.txt).
 - Motor: PlayCanvas (MIT).
