@@ -1,5 +1,5 @@
 Sound effects (all CC0 / public domain, from OpenGameArt.org):
-- shot*.mp3: single shots cut from "The Free Firearm Sound Library" (Walther PPQ and 1911 recordings), https://opengameart.org/content/the-free-firearm-sound-library
+- shot*.mp3, rifle*.mp3: single shots cut from "The Free Firearm Sound Library" (Walther PPQ, 1911 and AK-47 recordings), https://opengameart.org/content/the-free-firearm-sound-library
 - z_zombie-*.mp3: "Zombies Sound Pack" by artisticdude, made for Summoning Wars, https://opengameart.org/content/zombies-sound-pack
 - z_zombienoise*.mp3, z_fastzombie1.mp3: "Zombie noises and moans", https://opengameart.org/content/zombie-noises-and-moans
 Trimmed and loudness-normalised for the game.

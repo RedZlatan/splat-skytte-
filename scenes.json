@@ -12,7 +12,14 @@
   "materials": "./materials.json",
   "matmap": "./matmap.png",
   "mat": "brick",
-  "range": true
+  "range": true,
+  "fog": [
+   0.78,
+   0.8,
+   0.82,
+   0.012
+  ],
+  "amb": "wind"
  },
  {
   "id": "shoreditch",
@@ -23,7 +30,14 @@
   "url": "https://d28zzqy0iyovbz.cloudfront.net/be77a978/v1/lod-meta.json",
   "world": "./scenes/be77a978/world.json",
   "grid": "./scenes/be77a978/grid.png",
-  "mat": "brick"
+  "mat": "brick",
+  "fog": [
+   0.7,
+   0.72,
+   0.76,
+   0.022
+  ],
+  "amb": "city"
  },
  {
   "id": "belfast",
@@ -35,7 +49,14 @@
   "world": "./scenes/3560d96b/world.json",
   "grid": "./scenes/3560d96b/grid.png",
   "mat": "metal",
-  "indoor": true
+  "indoor": true,
+  "fog": [
+   0.7,
+   0.72,
+   0.75,
+   0.025
+  ],
+  "amb": "city"
  },
  {
   "id": "muckross",
@@ -46,11 +67,18 @@
   "url": "https://d28zzqy0iyovbz.cloudfront.net/eafc9cbd/v1/lod-meta.json",
   "world": "./scenes/eafc9cbd/world.json",
   "grid": "./scenes/eafc9cbd/grid.png",
-  "mat": "stone"
+  "mat": "stone",
+  "fog": [
+   0.72,
+   0.76,
+   0.7,
+   0.03
+  ],
+  "amb": "forest"
  },
  {
   "id": "ghosttown",
-  "title": "Gold King Mine spökstad, Arizona",
+  "title": "Gold King Mine sp\u00f6kstad, Arizona",
   "author": "tosolini",
   "user": "tosolini",
   "hash": "bb5062d1",
@@ -239,6 +267,13 @@
     -16.91,
     0.94
    ]
-  ]
+  ],
+  "fog": [
+   0.86,
+   0.78,
+   0.66,
+   0.018
+  ],
+  "amb": "desert"
  }
 ]

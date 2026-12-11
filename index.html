@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Ett skjutspel i förstaperson som körs i webbläsaren, i en fotorealistisk Gaussian splat-skanning av en gränd i London. Fönster och lyktor går att skjuta sönder, varje yta reagerar som sitt material (tegel, trä, metall, sten, glas), tomhylsor, rök, omladdning och sikte. Skjutbana med tavlor och nattstrid mot zombier. I VR: egna händer och armar, magasinbyte för hand. Prototyp, FPS, splat shooter.">
 <link rel="icon" href="data:,">
 <style>:root{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;--ink:#f3f1ea;--dim:#b9b4a6;--panel:#101113d1;--line:#ffffff29;--hot:#ff7a2e}*{box-sizing:border-box}html,body{height:100%;color:var(--ink);background:#0c0d0f;margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;overflow:hidden}canvas{outline:0;width:100vw;height:100vh;display:block}button{font:inherit;color:inherit}@media (prefers-reduced-motion:reduce){*,:before,:after{transition:none!important;animation:none!important}}</style>
-  <script type="module" crossorigin src="./assets/index-CZVu-FPd.js"></script>
+  <script type="module" crossorigin src="./assets/index-Dcm2R4Ix.js"></script>
 </head>
 <body>
 <canvas id="canvas" tabindex="0"></canvas>
@@ -15,7 +15,7 @@
 <style>#cross{pointer-events:none;opacity:.9;width:22px;height:22px;margin:-11px 0 0 -11px;position:fixed;top:50%;left:50%}#cross:before,#cross:after{content:"";background:#fff;position:absolute;box-shadow:0 0 0 1px #0000008c}#cross:before{clip-path:polygon(0 0,100% 0,100% 32%,0 32%,0 68%,100% 68%,100% 100%,0 100%);width:2px;height:22px;top:0;left:10px}#cross:after{clip-path:polygon(0 0,32% 0,32% 100%,0 100%,68% 100%,68% 0,100% 0,100% 100%);width:22px;height:2px;top:10px;left:0}#cross.hit:before,#cross.hit:after{background:var(--hot)}#hud{pointer-events:none;font-variant-numeric:tabular-nums;gap:10px;display:flex;position:fixed;top:14px;left:16px}#hud span{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 10px}#hud b{font-weight:650}#keys{color:var(--dim);background:var(--panel);border:1px solid var(--line);pointer-events:none;border-radius:8px;max-width:calc(100vw - 32px);padding:6px 10px;font-size:13px;position:fixed;bottom:14px;left:16px}#ammoWrap{background:var(--panel);border:1px solid var(--line);pointer-events:none;font-variant-numeric:tabular-nums;border-radius:8px;padding:6px 12px;font-size:18px;position:fixed;bottom:14px;right:16px}#vignette{pointer-events:none;opacity:0;background:radial-gradient(#78000000 45%,#8c0000d9 100%);position:fixed;inset:0}#fps{color:var(--dim);background:var(--panel);border:1px solid var(--line);pointer-events:none;font-variant-numeric:tabular-nums;border-radius:8px;padding:4px 8px;font-size:12px;position:fixed;top:14px;right:16px}</style>
 <div id="cross" hidden></div>
 <div id="hud" hidden><span><span id="scoreLabel">Träffar</span> <b id="score">0</b>/<b id="total">0</b></span><span>Tid <b id="time">0,0</b> s</span><span id="hp" hidden>Hälsa <b id="hpv">100</b></span><span id="mode">Dag</span></div>
-<div id="keys" hidden>WASD gå · Shift spring · C huka · klick skjut · höger musknapp (eller Q) sikta · R ladda om · N natt · F ficklampa · T börja om · Esc paus</div>
+<div id="keys" hidden>WASD gå · Shift spring · C huka · klick skjut · höger musknapp (eller Q) sikta · R ladda om · 1/2 (eller hjulet) pistol/gevär · N natt · F ficklampa · T börja om · Esc paus</div>
 <div id="ammoWrap" hidden><b id="ammo">15 / 15</b></div>
 <div id="vignette"></div>
 <div id="fps" hidden></div>
@@ -29,7 +29,7 @@
       <li>WASD går, Shift springer, C hukar, klick skjuter, höger musknapp siktar, R laddar om</li>
       <li>N växlar natt, F tänder ficklampan</li>
       <li>Skjutbanan: tolv tavlor på tid. Strid: zombier kommer genom gränden i mörkret, sikta på huvudet</li>
-      <li id="vrHelp" hidden>VR: avtryckaren skjuter. A släpper magasinet, hämta ett nytt med vänster grepp vid bröstet och tryck in det. Dra manteln med vänster hand (eller B). Vänster avtryckare: ficklampan. X: natt</li>
+      <li id="vrHelp" hidden>VR: avtryckaren skjuter. A släpper magasinet, hämta ett nytt med vänster grepp vid bröstet och tryck in det. Dra manteln med vänster hand (eller B). Vänster avtryckare: ficklampan. X: natt. Tryck in höger spak: byt till geväret. Med geväret: håll vänster grepp vid handskyddet för att hålla det med båda händerna, A laddar om.</li>
     </ul>
     <div class="bar"><i id="barFill"></i></div>
     <div id="status">Laddar scenen…</div>
