@@ -1,0 +1,13 @@
+[
+  {"id": "artillery", "title": "Artillery Passage, London", "author": "David Fletcher", "user": "artfletch", "hash": "f4897475",
+   "url": "./scene/lod-meta.json", "vrUrl": "./scene-vr/meta.json", "world": "./world.json", "grid": "./grid.png",
+   "materials": "./materials.json", "matmap": "./matmap.png", "mat": "brick", "range": true},
+  {"id": "shoreditch", "title": "New Inn Yard, Shoreditch, London", "author": "meshyard", "user": "meshyard", "hash": "be77a978",
+   "url": "https://d28zzqy0iyovbz.cloudfront.net/be77a978/v1/lod-meta.json", "world": "./scenes/be77a978/world.json", "grid": "./scenes/be77a978/grid.png", "mat": "brick"},
+  {"id": "belfast", "title": "HMS Belfast, maskinrummet", "author": "David Fletcher", "user": "artfletch", "hash": "3560d96b",
+   "url": "https://d28zzqy0iyovbz.cloudfront.net/3560d96b/v1/lod-meta.json", "world": "./scenes/3560d96b/world.json", "grid": "./scenes/3560d96b/grid.png", "mat": "metal", "indoor": true},
+  {"id": "muckross", "title": "Muckross Abbey, Irland", "author": "danimalzan", "user": "danimalzan", "hash": "eafc9cbd",
+   "url": "https://d28zzqy0iyovbz.cloudfront.net/eafc9cbd/v1/lod-meta.json", "world": "./scenes/eafc9cbd/world.json", "grid": "./scenes/eafc9cbd/grid.png", "mat": "stone"},
+  {"id": "ghosttown", "title": "Gold King Mine spökstad, Arizona", "author": "tosolini", "user": "tosolini", "hash": "bb5062d1",
+   "url": "https://d28zzqy0iyovbz.cloudfront.net/bb5062d1/v1/lod-meta.json", "world": "./scenes/bb5062d1/world.json", "grid": "./scenes/bb5062d1/grid.png", "mat": "metal"}
+]
