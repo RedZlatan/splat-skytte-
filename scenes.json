@@ -1,13 +1,244 @@
 [
-  {"id": "artillery", "title": "Artillery Passage, London", "author": "David Fletcher", "user": "artfletch", "hash": "f4897475",
-   "url": "./scene/lod-meta.json", "vrUrl": "./scene-vr/meta.json", "world": "./world.json", "grid": "./grid.png",
-   "materials": "./materials.json", "matmap": "./matmap.png", "mat": "brick", "range": true},
-  {"id": "shoreditch", "title": "New Inn Yard, Shoreditch, London", "author": "meshyard", "user": "meshyard", "hash": "be77a978",
-   "url": "https://d28zzqy0iyovbz.cloudfront.net/be77a978/v1/lod-meta.json", "world": "./scenes/be77a978/world.json", "grid": "./scenes/be77a978/grid.png", "mat": "brick"},
-  {"id": "belfast", "title": "HMS Belfast, maskinrummet", "author": "David Fletcher", "user": "artfletch", "hash": "3560d96b",
-   "url": "https://d28zzqy0iyovbz.cloudfront.net/3560d96b/v1/lod-meta.json", "world": "./scenes/3560d96b/world.json", "grid": "./scenes/3560d96b/grid.png", "mat": "metal", "indoor": true},
-  {"id": "muckross", "title": "Muckross Abbey, Irland", "author": "danimalzan", "user": "danimalzan", "hash": "eafc9cbd",
-   "url": "https://d28zzqy0iyovbz.cloudfront.net/eafc9cbd/v1/lod-meta.json", "world": "./scenes/eafc9cbd/world.json", "grid": "./scenes/eafc9cbd/grid.png", "mat": "stone"},
-  {"id": "ghosttown", "title": "Gold King Mine spökstad, Arizona", "author": "tosolini", "user": "tosolini", "hash": "bb5062d1",
-   "url": "https://d28zzqy0iyovbz.cloudfront.net/bb5062d1/v1/lod-meta.json", "world": "./scenes/bb5062d1/world.json", "grid": "./scenes/bb5062d1/grid.png", "mat": "metal"}
+ {
+  "id": "artillery",
+  "title": "Artillery Passage, London",
+  "author": "David Fletcher",
+  "user": "artfletch",
+  "hash": "f4897475",
+  "url": "./scene/lod-meta.json",
+  "vrUrl": "./scene-vr/meta.json",
+  "world": "./world.json",
+  "grid": "./grid.png",
+  "materials": "./materials.json",
+  "matmap": "./matmap.png",
+  "mat": "brick",
+  "range": true
+ },
+ {
+  "id": "shoreditch",
+  "title": "New Inn Yard, Shoreditch, London",
+  "author": "meshyard",
+  "user": "meshyard",
+  "hash": "be77a978",
+  "url": "https://d28zzqy0iyovbz.cloudfront.net/be77a978/v1/lod-meta.json",
+  "world": "./scenes/be77a978/world.json",
+  "grid": "./scenes/be77a978/grid.png",
+  "mat": "brick"
+ },
+ {
+  "id": "belfast",
+  "title": "HMS Belfast, maskinrummet",
+  "author": "David Fletcher",
+  "user": "artfletch",
+  "hash": "3560d96b",
+  "url": "https://d28zzqy0iyovbz.cloudfront.net/3560d96b/v1/lod-meta.json",
+  "world": "./scenes/3560d96b/world.json",
+  "grid": "./scenes/3560d96b/grid.png",
+  "mat": "metal",
+  "indoor": true
+ },
+ {
+  "id": "muckross",
+  "title": "Muckross Abbey, Irland",
+  "author": "danimalzan",
+  "user": "danimalzan",
+  "hash": "eafc9cbd",
+  "url": "https://d28zzqy0iyovbz.cloudfront.net/eafc9cbd/v1/lod-meta.json",
+  "world": "./scenes/eafc9cbd/world.json",
+  "grid": "./scenes/eafc9cbd/grid.png",
+  "mat": "stone"
+ },
+ {
+  "id": "ghosttown",
+  "title": "Gold King Mine spökstad, Arizona",
+  "author": "tosolini",
+  "user": "tosolini",
+  "hash": "bb5062d1",
+  "url": "https://d28zzqy0iyovbz.cloudfront.net/bb5062d1/v1/lod-meta.json",
+  "world": "./scenes/bb5062d1/world.json",
+  "grid": "./scenes/bb5062d1/grid.png",
+  "mat": "metal",
+  "drums": [
+   [
+    10.62,
+    -0.4,
+    -11.47,
+    0.94
+   ],
+   [
+    9.77,
+    -0.4,
+    -11.88,
+    0.94
+   ],
+   [
+    9.18,
+    -0.3,
+    -11.56,
+    0.94
+   ],
+   [
+    8.63,
+    -0.3,
+    -11.87,
+    0.94
+   ],
+   [
+    7.86,
+    -0.55,
+    -11.64,
+    0.79
+   ],
+   [
+    9.23,
+    -0.3,
+    -12.26,
+    0.94
+   ],
+   [
+    10.18,
+    -0.2,
+    -12.64,
+    0.94
+   ],
+   [
+    9.5,
+    -0.2,
+    -12.85,
+    0.94
+   ],
+   [
+    12.7,
+    -0.55,
+    -12.87,
+    0.79
+   ],
+   [
+    8.07,
+    -0.55,
+    -12.99,
+    0.89
+   ],
+   [
+    11.85,
+    -0.55,
+    -13.46,
+    0.79
+   ],
+   [
+    10.44,
+    -0.1,
+    -13.22,
+    0.94
+   ],
+   [
+    9.85,
+    -0.2,
+    -13.4,
+    0.94
+   ],
+   [
+    9.31,
+    -0.1,
+    -13.58,
+    0.94
+   ],
+   [
+    8.33,
+    -0.55,
+    -13.8,
+    0.89
+   ],
+   [
+    11.41,
+    0.0,
+    -13.85,
+    0.94
+   ],
+   [
+    10.67,
+    -0.1,
+    -13.77,
+    0.94
+   ],
+   [
+    10.08,
+    -0.1,
+    -14,
+    0.94
+   ],
+   [
+    9.5,
+    0.0,
+    -14.13,
+    0.94
+   ],
+   [
+    8.9,
+    -0.5,
+    -14.54,
+    0.94
+   ],
+   [
+    10.93,
+    0.0,
+    -14.32,
+    0.94
+   ],
+   [
+    10.35,
+    0.0,
+    -14.49,
+    0.94
+   ],
+   [
+    9.78,
+    0.1,
+    -14.64,
+    0.94
+   ],
+   [
+    7.89,
+    -0.5,
+    -14.88,
+    0.94
+   ],
+   [
+    9.14,
+    -0.55,
+    -9.81,
+    0.89
+   ],
+   [
+    8.56,
+    -0.5,
+    -9.95,
+    0.94
+   ],
+   [
+    9.42,
+    -0.5,
+    -10.3,
+    0.94
+   ],
+   [
+    8.82,
+    -0.5,
+    -10.55,
+    0.94
+   ],
+   [
+    8.23,
+    -0.3,
+    -9.44,
+    0.94
+   ],
+   [
+    9.15,
+    -0.3,
+    -16.91,
+    0.94
+   ]
+  ]
+ }
 ]
