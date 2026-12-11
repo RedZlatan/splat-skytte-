@@ -13,4 +13,5 @@ Erkännanden:
 - Skanningen Artillery Passage av David Fletcher (CC BY 4.0, se scene/LICENSE.txt), komprimerad av Will Eastcott.
 - Zombierna och spelarens kropp är figurer ur Microsoft Rocketbox (MIT, se soldier-LICENSE.txt).
 - Pistolen är "GLOCK 21-S1" av sribnyjslavik på CGTrader (royalty free, se pistol-LICENSE.txt). GLOCK är ett varumärke som tillhör GLOCK, Inc., och projektet har ingen koppling till företaget.
+- Ljud: pistolskott ur "The Free Firearm Sound Library" och zombieljud av artisticdude och ur "Zombie noises and moans", alla CC0 från OpenGameArt (se sfx/LICENSE.txt).
 - Motor: PlayCanvas (MIT).
