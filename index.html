@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Splat-skytte: Artillery Passage</title>
+<meta name="claude:search" content="Ett skjutspel i förstaperson som körs i webbläsaren, i en fotorealistisk Gaussian splat-skanning av en gränd i London. Fönster och lyktor går att skjuta sönder, varje yta reagerar som sitt material (tegel, trä, metall, sten, glas), tomhylsor, rök, omladdning och sikte. Skjutbana med tavlor och stridsläge med soldater. Prototyp, FPS, splat shooter.">
+<link rel="icon" href="data:,">
+<style>:root{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;--ink:#f3f1ea;--dim:#b9b4a6;--panel:#101113d1;--line:#ffffff29;--hot:#ff7a2e}*{box-sizing:border-box}html,body{height:100%;color:var(--ink);background:#0c0d0f;margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;overflow:hidden}canvas{outline:0;width:100vw;height:100vh;display:block}button{font:inherit;color:inherit}@media (prefers-reduced-motion:reduce){*,:before,:after{transition:none!important;animation:none!important}}</style>
+  <script type="module" crossorigin src="./assets/index-_QYyXIOm.js"></script>
+</head>
+<body>
+<canvas id="canvas" tabindex="0"></canvas>
+
+<style>#cross{pointer-events:none;opacity:.9;width:22px;height:22px;margin:-11px 0 0 -11px;position:fixed;top:50%;left:50%}#cross:before,#cross:after{content:"";background:#fff;position:absolute;box-shadow:0 0 0 1px #0000008c}#cross:before{clip-path:polygon(0 0,100% 0,100% 32%,0 32%,0 68%,100% 68%,100% 100%,0 100%);width:2px;height:22px;top:0;left:10px}#cross:after{clip-path:polygon(0 0,32% 0,32% 100%,0 100%,68% 100%,68% 0,100% 0,100% 100%);width:22px;height:2px;top:10px;left:0}#cross.hit:before,#cross.hit:after{background:var(--hot)}#hud{pointer-events:none;font-variant-numeric:tabular-nums;gap:10px;display:flex;position:fixed;top:14px;left:16px}#hud span{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 10px}#hud b{font-weight:650}#keys{color:var(--dim);background:var(--panel);border:1px solid var(--line);pointer-events:none;border-radius:8px;max-width:calc(100vw - 32px);padding:6px 10px;font-size:13px;position:fixed;bottom:14px;left:16px}#ammoWrap{background:var(--panel);border:1px solid var(--line);pointer-events:none;font-variant-numeric:tabular-nums;border-radius:8px;padding:6px 12px;font-size:18px;position:fixed;bottom:14px;right:16px}#vignette{pointer-events:none;opacity:0;background:radial-gradient(#78000000 45%,#8c0000d9 100%);position:fixed;inset:0}#fps{color:var(--dim);background:var(--panel);border:1px solid var(--line);pointer-events:none;font-variant-numeric:tabular-nums;border-radius:8px;padding:4px 8px;font-size:12px;position:fixed;top:14px;right:16px}</style>
+<div id="cross" hidden></div>
+<div id="hud" hidden><span><span id="scoreLabel">Träffar</span> <b id="score">0</b>/<b id="total">0</b></span><span>Tid <b id="time">0,0</b> s</span><span id="hp" hidden>Hälsa <b id="hpv">100</b></span><span id="mode">Dag</span></div>
+<div id="keys" hidden>WASD gå · Shift spring · C huka · klick skjut · höger musknapp (eller Q) sikta · R ladda om · N natt · F ficklampa · T börja om · Esc paus</div>
+<div id="ammoWrap" hidden><b id="ammo">15 / 15</b></div>
+<div id="vignette"></div>
+<div id="fps" hidden></div>
+
+<style>#overlay{background:#08090bb8;place-items:center;padding:20px;display:grid;position:fixed;inset:0}#overlay[hidden]{display:none}.card{border:1px solid var(--line);background:#15171a;border-radius:14px;width:min(520px,100%);padding:26px 26px 20px}.card h1{letter-spacing:-.01em;margin:0 0 4px;font-size:22px;line-height:1.2}.card p{color:var(--dim);margin:8px 0}.card ul{color:var(--dim);margin:10px 0 14px;padding-left:18px}.card li{margin:3px 0}.bar{background:#ffffff1a;border-radius:2px;height:4px;margin:16px 0 8px;overflow:hidden}.bar i{background:var(--hot);width:0;height:100%;transition:width .2s;display:block}#status{color:var(--dim);min-height:1.45em;font-size:13px}.row{gap:10px;display:flex}.go.vr{color:#fff;width:100%;font:inherit;cursor:pointer;background:#3b6fd8;border:0;border-radius:10px;margin-top:10px;padding:12px;font-weight:600}#go,#goFight,#go2{background:var(--hot);color:#1a0d04;cursor:pointer;border:0;border-radius:10px;width:100%;margin-top:12px;padding:12px 16px;font-size:16px;font-weight:700}#go.alt,#goFight,#go2{color:var(--ink);border:1px solid var(--line);background:#2b2e33}#go:disabled,#goFight:disabled{color:#8b8d92;cursor:default;background:#3a3c40}#go:focus-visible{outline-offset:2px;outline:2px solid #fff}#gfx{color:#c9c5b8;cursor:pointer;background:0 0;border:0;margin-top:10px;padding:4px 0;font-size:13px;text-decoration:underline}#gfx:focus-visible{outline-offset:2px;outline:2px solid #fff}.credit{color:#8f8b80;margin-top:14px;font-size:12px}.credit a{color:#c9c5b8}</style>
+<div id="overlay">
+  <div class="card">
+    <h1 id="ovTitle">Splat-skytte i Artillery Passage</h1>
+    <p id="ovText">En riktig gränd i London, skannad som 5 miljoner färgfläckar. Fönstren går sönder, tegel dammar, lyktstolpar gnistrar.</p>
+    <ul>
+      <li>WASD går, Shift springer, C hukar, klick skjuter, höger musknapp siktar, R laddar om</li>
+      <li>N växlar natt, F tänder ficklampan</li>
+      <li>Skjutbanan: tolv tavlor på tid. Strid: soldater kommer genom gränden</li>
+    </ul>
+    <div class="bar"><i id="barFill"></i></div>
+    <div id="status">Laddar scenen (ungefär 78 MB)…</div>
+    <div class="row"><button id="go" class="go" type="button" disabled>Skjutbanan</button><button id="goFight" class="go alt" type="button" disabled>Strid</button></div>
+    <button id="go2" class="go alt" type="button" hidden></button>
+    <div class="row" id="vrRow" hidden><button id="vrRange" class="go vr" type="button" disabled>Skjutbanan i VR</button><button id="vrFight" class="go vr" type="button" disabled>Strid i VR</button></div>
+    <button id="gfx" type="button" hidden></button>
+    <div class="credit">Skanning: ”Artillery Passage” av <a href="https://superspl.at/user/artfletch">David Fletcher</a>, <a href="http://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Komprimerad till SOG av Will Eastcott. Soldat: Military_Male_01 ur Microsoft Rocketbox (MIT, se soldier-LICENSE.txt). Motor: PlayCanvas (MIT).</div>
+  </div>
+</div>
+
+</body>
+</html>
