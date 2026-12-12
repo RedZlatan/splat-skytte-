@@ -19,7 +19,8 @@
    0.82,
    0.012
   ],
-  "amb": "wind"
+  "amb": "wind",
+  "wind": 0.8
  },
  {
   "id": "shoreditch",
@@ -37,7 +38,8 @@
    0.76,
    0.022
   ],
-  "amb": "city"
+  "amb": "city",
+  "wind": 0.3
  },
  {
   "id": "belfast",
@@ -56,7 +58,8 @@
    0.75,
    0.025
   ],
-  "amb": "city"
+  "amb": "city",
+  "wind": 0.4
  },
  {
   "id": "muckross",
@@ -74,7 +77,8 @@
    0.7,
    0.03
   ],
-  "amb": "forest"
+  "amb": "forest",
+  "wind": 1.0
  },
  {
   "id": "ghosttown",
@@ -190,6 +194,7 @@
    0.66,
    0.018
   ],
-  "amb": "desert"
+  "amb": "desert",
+  "wind": 0.7
  }
 ]
