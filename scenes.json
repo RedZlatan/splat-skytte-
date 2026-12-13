@@ -20,7 +20,8 @@
    0.012
   ],
   "amb": "wind",
-  "wind": 0.8
+  "wind": 0.8,
+  "cloud": 0.26
  },
  {
   "id": "shoreditch",
@@ -39,7 +40,8 @@
    0.022
   ],
   "amb": "city",
-  "wind": 0.3
+  "wind": 0.3,
+  "cloud": 0.2
  },
  {
   "id": "belfast",
@@ -59,7 +61,8 @@
    0.025
   ],
   "amb": "city",
-  "wind": 0.4
+  "wind": 0.4,
+  "cloud": 0.2
  },
  {
   "id": "muckross",
@@ -78,7 +81,8 @@
    0.03
   ],
   "amb": "forest",
-  "wind": 1.0
+  "wind": 1.0,
+  "cloud": 0.26
  },
  {
   "id": "ghosttown",
@@ -195,7 +199,8 @@
    0.018
   ],
   "amb": "desert",
-  "wind": 0.7
+  "wind": 0.7,
+  "cloud": 0.26
  },
  {
   "id": "trogir",
@@ -213,7 +218,8 @@
    0.74,
    0.012
   ],
-  "amb": "city",
-  "wind": 0.3
+  "amb": "coast",
+  "wind": 0.3,
+  "cloud": 0.24
  }
 ]
