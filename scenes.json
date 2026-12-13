@@ -82,7 +82,7 @@
  },
  {
   "id": "ghosttown",
-  "title": "Gold King Mine sp\u00f6kstad, Arizona",
+  "title": "Gold King Mine spökstad, Arizona",
   "author": "tosolini",
   "user": "tosolini",
   "hash": "bb5062d1",
@@ -196,5 +196,24 @@
   ],
   "amb": "desert",
   "wind": 0.7
+ },
+ {
+  "id": "trogir",
+  "title": "Gränderna i Trogir, Kroatien",
+  "author": "tosolini",
+  "user": "tosolini",
+  "hash": "14bac5b2",
+  "url": "https://d28zzqy0iyovbz.cloudfront.net/14bac5b2/v1/lod-meta.json",
+  "world": "./scenes/14bac5b2/world.json",
+  "grid": "./scenes/14bac5b2/grid.png",
+  "mat": "stone",
+  "fog": [
+   0.8,
+   0.78,
+   0.74,
+   0.012
+  ],
+  "amb": "city",
+  "wind": 0.3
  }
 ]
