@@ -221,5 +221,31 @@
   "amb": "coast",
   "wind": 0.3,
   "cloud": 0.24
+ },
+ {
+  "id": "lublin",
+  "title": "Centrala Lublin, Polen (stor strömmande värld)",
+  "author": "Andrii Shramko, Teleportour",
+  "user": "",
+  "hash": "lublin",
+  "url": "https://code.playcanvas.com/examples_data/downtown_02/lod-meta.json",
+  "world": "./scenes/lublin/world.json",
+  "grid": "./scenes/lublin/grid.png",
+  "rot": [
+   -90,
+   0,
+   0
+  ],
+  "mat": "stone",
+  "fog": [
+   0.78,
+   0.8,
+   0.84,
+   0.008
+  ],
+  "amb": "city",
+  "wind": 0.4,
+  "cloud": 0.26,
+  "credit": "Lublin: Andrii Shramko / Teleportour (teleportour.com), via PlayCanvas"
  }
 ]
