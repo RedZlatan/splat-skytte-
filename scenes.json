@@ -200,7 +200,8 @@
   ],
   "amb": "desert",
   "wind": 0.7,
-  "cloud": 0.26
+  "cloud": 0.26,
+  "ceil": 5
  },
  {
   "id": "trogir",
