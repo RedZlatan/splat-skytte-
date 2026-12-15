@@ -247,6 +247,7 @@
   "amb": "city",
   "wind": 0.4,
   "cloud": 0.26,
-  "credit": "Lublin: Andrii Shramko / Teleportour (teleportour.com), via PlayCanvas"
+  "credit": "Lublin: Andrii Shramko / Teleportour (teleportour.com), via PlayCanvas",
+  "hidden": true
  }
 ]
